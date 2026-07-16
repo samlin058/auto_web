@@ -1,0 +1,6 @@
+#surefire
+#Wed Sep 30 12:50:35 CST 2020
+org.uncommons.reportng.escape-output=false
+user.dir=D\:\\samlin\\workspace\\auto_web
+localRepository=D\:\\samlin\\javaFile\\mavenRepository
+basedir=D\:\\samlin\\workspace\\auto_web

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuite tests="4" failures="1" name="TestSuite" time="57.452" errors="0" skipped="0">
+  <properties>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk1.8.0_131\jre\bin"/>
+    <property name="java.vm.version" value="25.131-b11"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="java.vendor.url" value="http://java.oracle.com/"/>
+    <property name="path.separator" value=";"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="user.script" value=""/>
+    <property name="user.country" value="CN"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="user.dir" value="D:\samlin\workspace\auto_web"/>
+    <property name="java.runtime.version" value="1.8.0_131-b11"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="basedir" value="D:\samlin\workspace\auto_web"/>
+    <property name="java.endorsed.dirs" value="C:\Program Files\Java\jdk1.8.0_131\jre\lib\endorsed"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="surefire.real.class.path" value="D:\samlin\workspace\auto_web\target\surefire\surefirebooter2362040338825495947.jar"/>
+    <property name="java.io.tmpdir" value="C:\Users\samlin\AppData\Local\Temp\"/>
+    <property name="line.separator" value="
+"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="user.variant" value=""/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="sun.jnu.encoding" value="GBK"/>
+    <property name="jnidispatch.path" value="C:\Users\samlin\AppData\Local\Temp\jna--909679022\jna2528049444546742874.dll"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk1.8.0_131\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Program Files/Java/jre1.8.0_131/bin/server;C:/Program Files/Java/jre1.8.0_131/bin;C:/Program Files/Java/jre1.8.0_131/lib/amd64;D:\samlin\software\xshell\;D:\samlin\software\xftp\;C:\ProgramData\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;D:\samlin\javaFile\apache-maven-3.5.2\bin;C:\Program Files\Java\jdk1.8.0_131\bin;C:\Program Files\Java\jdk1.8.0_131\jre\bin;C:\Program Files\MySQL\MySQL Server 5.5\bin;D:\samlin\software\git\Git\cmd;C:\Users\samlin\AppData\Local\Microsoft\WindowsApps;D:\samlin\software\vscode\Microsoft VS Code\bin;D:\samlin\javaFile\apache-maven-3.5.2\bin;;D:\samlin\javaFile\eclipse;;."/>
+    <property name="surefire.test.class.path" value="D:\samlin\workspace\auto_web\target\test-classes;D:\samlin\workspace\auto_web\target\classes;D:\samlin\javaFile\mavenRepository\log4j\log4j\1.2.17\log4j-1.2.17.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-java\2.53.1\selenium-java-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-chrome-driver\2.53.1\selenium-chrome-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-remote-driver\2.53.1\selenium-remote-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\cglib\cglib-nodep\2.1_3\cglib-nodep-2.1_3.jar;D:\samlin\javaFile\mavenRepository\com\google\code\gson\gson\2.3.1\gson-2.3.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-api\2.53.1\selenium-api-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\apache\httpcomponents\httpclient\4.5.1\httpclient-4.5.1.jar;D:\samlin\javaFile\mavenRepository\org\apache\httpcomponents\httpcore\4.4.3\httpcore-4.4.3.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-edge-driver\2.53.1\selenium-edge-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\commons-io\commons-io\2.4\commons-io-2.4.jar;D:\samlin\javaFile\mavenRepository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\htmlunit-driver\2.21\htmlunit-driver-2.21.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\htmlunit\htmlunit\2.21\htmlunit-2.21.jar;D:\samlin\javaFile\mavenRepository\xalan\xalan\2.7.2\xalan-2.7.2.jar;D:\samlin\javaFile\mavenRepository\xalan\serializer\2.7.2\serializer-2.7.2.jar;D:\samlin\javaFile\mavenRepository\org\apache\commons\commons-lang3\3.4\commons-lang3-3.4.jar;D:\samlin\javaFile\mavenRepository\org\apache\httpcomponents\httpmime\4.5.2\httpmime-4.5.2.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\htmlunit\htmlunit-core-js\2.17\htmlunit-core-js-2.17.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\htmlunit\neko-htmlunit\2.21\neko-htmlunit-2.21.jar;D:\samlin\javaFile\mavenRepository\xerces\xercesImpl\2.11.0\xercesImpl-2.11.0.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\cssparser\cssparser\0.9.18\cssparser-0.9.18.jar;D:\samlin\javaFile\mavenRepository\org\w3c\css\sac\1.3\sac-1.3.jar;D:\samlin\javaFile\mavenRepository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\websocket\websocket-client\9.2.15.v20160210\websocket-client-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\jetty-util\9.2.15.v20160210\jetty-util-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\jetty-io\9.2.15.v20160210\jetty-io-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\websocket\websocket-common\9.2.15.v20160210\websocket-common-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\websocket\websocket-api\9.2.15.v20160210\websocket-api-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\commons-collections\commons-collections\3.2.2\commons-collections-3.2.2.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-firefox-driver\2.53.1\selenium-firefox-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-ie-driver\2.53.1\selenium-ie-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\net\java\dev\jna\jna\4.1.0\jna-4.1.0.jar;D:\samlin\javaFile\mavenRepository\net\java\dev\jna\jna-platform\4.1.0\jna-platform-4.1.0.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-safari-driver\2.53.1\selenium-safari-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\io\netty\netty\3.5.7.Final\netty-3.5.7.Final.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-support\2.53.1\selenium-support-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-leg-rc\2.53.1\selenium-leg-rc-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\testng\testng\6.9.5\testng-6.9.5.jar;D:\samlin\javaFile\mavenRepository\junit\junit\4.10\junit-4.10.jar;D:\samlin\javaFile\mavenRepository\org\hamcrest\hamcrest-core\1.1\hamcrest-core-1.1.jar;D:\samlin\javaFile\mavenRepository\com\beust\jcommander\1.48\jcommander-1.48.jar;D:\samlin\javaFile\mavenRepository\org\apache\ant\ant\1.7.0\ant-1.7.0.jar;D:\samlin\javaFile\mavenRepository\org\apache\ant\ant-launcher\1.7.0\ant-launcher-1.7.0.jar;D:\samlin\javaFile\mavenRepository\com\google\inject\guice\4.0\guice-4.0-no_aop.jar;D:\samlin\javaFile\mavenRepository\javax\inject\javax.inject\1\javax.inject-1.jar;D:\samlin\javaFile\mavenRepository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;D:\samlin\javaFile\mavenRepository\com\google\guava\guava\16.0.1\guava-16.0.1.jar;D:\samlin\javaFile\mavenRepository\org\yaml\snakeyaml\1.15\snakeyaml-1.15.jar;D:\samlin\javaFile\mavenRepository\org\beanshell\bsh\2.0b4\bsh-2.0b4.jar;D:\samlin\javaFile\mavenRepository\xml-apis\xml-apis\1.4.01\xml-apis-1.4.01.jar;D:\samlin\javaFile\mavenRepository\org\apache\poi\poi-ooxml\3.15\poi-ooxml-3.15.jar;D:\samlin\javaFile\mavenRepository\org\apache\poi\poi\3.15\poi-3.15.jar;D:\samlin\javaFile\mavenRepository\commons-codec\commons-codec\1.10\commons-codec-1.10.jar;D:\samlin\javaFile\mavenRepository\org\apache\commons\commons-collections4\4.1\commons-collections4-4.1.jar;D:\samlin\javaFile\mavenRepository\org\apache\poi\poi-ooxml-schemas\3.15\poi-ooxml-schemas-3.15.jar;D:\samlin\javaFile\mavenRepository\org\apache\xmlbeans\xmlbeans\2.6.0\xmlbeans-2.6.0.jar;D:\samlin\javaFile\mavenRepository\stax\stax-api\1.0.1\stax-api-1.0.1.jar;D:\samlin\javaFile\mavenRepository\com\github\virtuald\curvesapi\1.04\curvesapi-1.04.jar;D:\samlin\javaFile\mavenRepository\dom4j\dom4j\1.6.1\dom4j-1.6.1.jar;D:\samlin\javaFile\mavenRepository\org\uncommons\reportng\1.1.4\reportng-1.1.4.jar;D:\samlin\javaFile\mavenRepository\velocity\velocity\1.4\velocity-1.4.jar;D:\samlin\javaFile\mavenRepository\velocity\velocity-dep\1.4\velocity-dep-1.4.jar;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="os.version" value="10.0"/>
+    <property name="user.home" value="C:\Users\samlin"/>
+    <property name="user.timezone" value="Asia/Shanghai"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="user.name" value="samlin"/>
+    <property name="java.class.path" value="D:\samlin\workspace\auto_web\target\test-classes;D:\samlin\workspace\auto_web\target\classes;D:\samlin\javaFile\mavenRepository\log4j\log4j\1.2.17\log4j-1.2.17.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-java\2.53.1\selenium-java-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-chrome-driver\2.53.1\selenium-chrome-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-remote-driver\2.53.1\selenium-remote-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\cglib\cglib-nodep\2.1_3\cglib-nodep-2.1_3.jar;D:\samlin\javaFile\mavenRepository\com\google\code\gson\gson\2.3.1\gson-2.3.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-api\2.53.1\selenium-api-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\apache\httpcomponents\httpclient\4.5.1\httpclient-4.5.1.jar;D:\samlin\javaFile\mavenRepository\org\apache\httpcomponents\httpcore\4.4.3\httpcore-4.4.3.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-edge-driver\2.53.1\selenium-edge-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\commons-io\commons-io\2.4\commons-io-2.4.jar;D:\samlin\javaFile\mavenRepository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\htmlunit-driver\2.21\htmlunit-driver-2.21.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\htmlunit\htmlunit\2.21\htmlunit-2.21.jar;D:\samlin\javaFile\mavenRepository\xalan\xalan\2.7.2\xalan-2.7.2.jar;D:\samlin\javaFile\mavenRepository\xalan\serializer\2.7.2\serializer-2.7.2.jar;D:\samlin\javaFile\mavenRepository\org\apache\commons\commons-lang3\3.4\commons-lang3-3.4.jar;D:\samlin\javaFile\mavenRepository\org\apache\httpcomponents\httpmime\4.5.2\httpmime-4.5.2.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\htmlunit\htmlunit-core-js\2.17\htmlunit-core-js-2.17.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\htmlunit\neko-htmlunit\2.21\neko-htmlunit-2.21.jar;D:\samlin\javaFile\mavenRepository\xerces\xercesImpl\2.11.0\xercesImpl-2.11.0.jar;D:\samlin\javaFile\mavenRepository\net\sourceforge\cssparser\cssparser\0.9.18\cssparser-0.9.18.jar;D:\samlin\javaFile\mavenRepository\org\w3c\css\sac\1.3\sac-1.3.jar;D:\samlin\javaFile\mavenRepository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\websocket\websocket-client\9.2.15.v20160210\websocket-client-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\jetty-util\9.2.15.v20160210\jetty-util-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\jetty-io\9.2.15.v20160210\jetty-io-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\websocket\websocket-common\9.2.15.v20160210\websocket-common-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\org\eclipse\jetty\websocket\websocket-api\9.2.15.v20160210\websocket-api-9.2.15.v20160210.jar;D:\samlin\javaFile\mavenRepository\commons-collections\commons-collections\3.2.2\commons-collections-3.2.2.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-firefox-driver\2.53.1\selenium-firefox-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-ie-driver\2.53.1\selenium-ie-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\net\java\dev\jna\jna\4.1.0\jna-4.1.0.jar;D:\samlin\javaFile\mavenRepository\net\java\dev\jna\jna-platform\4.1.0\jna-platform-4.1.0.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-safari-driver\2.53.1\selenium-safari-driver-2.53.1.jar;D:\samlin\javaFile\mavenRepository\io\netty\netty\3.5.7.Final\netty-3.5.7.Final.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-support\2.53.1\selenium-support-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\seleniumhq\selenium\selenium-leg-rc\2.53.1\selenium-leg-rc-2.53.1.jar;D:\samlin\javaFile\mavenRepository\org\testng\testng\6.9.5\testng-6.9.5.jar;D:\samlin\javaFile\mavenRepository\junit\junit\4.10\junit-4.10.jar;D:\samlin\javaFile\mavenRepository\org\hamcrest\hamcrest-core\1.1\hamcrest-core-1.1.jar;D:\samlin\javaFile\mavenRepository\com\beust\jcommander\1.48\jcommander-1.48.jar;D:\samlin\javaFile\mavenRepository\org\apache\ant\ant\1.7.0\ant-1.7.0.jar;D:\samlin\javaFile\mavenRepository\org\apache\ant\ant-launcher\1.7.0\ant-launcher-1.7.0.jar;D:\samlin\javaFile\mavenRepository\com\google\inject\guice\4.0\guice-4.0-no_aop.jar;D:\samlin\javaFile\mavenRepository\javax\inject\javax.inject\1\javax.inject-1.jar;D:\samlin\javaFile\mavenRepository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;D:\samlin\javaFile\mavenRepository\com\google\guava\guava\16.0.1\guava-16.0.1.jar;D:\samlin\javaFile\mavenRepository\org\yaml\snakeyaml\1.15\snakeyaml-1.15.jar;D:\samlin\javaFile\mavenRepository\org\beanshell\bsh\2.0b4\bsh-2.0b4.jar;D:\samlin\javaFile\mavenRepository\xml-apis\xml-apis\1.4.01\xml-apis-1.4.01.jar;D:\samlin\javaFile\mavenRepository\org\apache\poi\poi-ooxml\3.15\poi-ooxml-3.15.jar;D:\samlin\javaFile\mavenRepository\org\apache\poi\poi\3.15\poi-3.15.jar;D:\samlin\javaFile\mavenRepository\commons-codec\commons-codec\1.10\commons-codec-1.10.jar;D:\samlin\javaFile\mavenRepository\org\apache\commons\commons-collections4\4.1\commons-collections4-4.1.jar;D:\samlin\javaFile\mavenRepository\org\apache\poi\poi-ooxml-schemas\3.15\poi-ooxml-schemas-3.15.jar;D:\samlin\javaFile\mavenRepository\org\apache\xmlbeans\xmlbeans\2.6.0\xmlbeans-2.6.0.jar;D:\samlin\javaFile\mavenRepository\stax\stax-api\1.0.1\stax-api-1.0.1.jar;D:\samlin\javaFile\mavenRepository\com\github\virtuald\curvesapi\1.04\curvesapi-1.04.jar;D:\samlin\javaFile\mavenRepository\dom4j\dom4j\1.6.1\dom4j-1.6.1.jar;D:\samlin\javaFile\mavenRepository\org\uncommons\reportng\1.1.4\reportng-1.1.4.jar;D:\samlin\javaFile\mavenRepository\velocity\velocity\1.4\velocity-1.4.jar;D:\samlin\javaFile\mavenRepository\velocity\velocity-dep\1.4\velocity-dep-1.4.jar;"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk1.8.0_131\jre"/>
+    <property name="sun.java.command" value="D:\samlin\workspace\auto_web\target\surefire\surefirebooter2362040338825495947.jar D:\samlin\workspace\auto_web\target\surefire\surefire4620444114439996306tmp D:\samlin\workspace\auto_web\target\surefire\surefire9167282091927423106tmp"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="user.language" value="zh"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.version" value="1.8.0_131"/>
+    <property name="java.ext.dirs" value="C:\Program Files\Java\jdk1.8.0_131\jre\lib\ext;C:\Windows\Sun\Java\lib\ext"/>
+    <property name="sun.boot.class.path" value="C:\Program Files\Java\jdk1.8.0_131\jre\lib\resources.jar;C:\Program Files\Java\jdk1.8.0_131\jre\lib\rt.jar;C:\Program Files\Java\jdk1.8.0_131\jre\lib\sunrsasign.jar;C:\Program Files\Java\jdk1.8.0_131\jre\lib\jsse.jar;C:\Program Files\Java\jdk1.8.0_131\jre\lib\jce.jar;C:\Program Files\Java\jdk1.8.0_131\jre\lib\charsets.jar;C:\Program Files\Java\jdk1.8.0_131\jre\lib\jfr.jar;C:\Program Files\Java\jdk1.8.0_131\jre\classes"/>
+    <property name="webdriver.chrome.driver" value="src/test/resources/Driver/chromedriver.exe"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="org.uncommons.reportng.escape-output" value="false"/>
+    <property name="localRepository" value="D:\samlin\javaFile\mavenRepository"/>
+    <property name="file.separator" value="\"/>
+    <property name="java.vendor.url.bug" value="http://bugreport.sun.com/bugreport/"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="sun.desktop" value="windows"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+  </properties>
+  <testcase classname="cases.Demo" name="ECS_001" time="17.855"/>
+  <testcase classname="cases.Goblin" name="case_1" time="17.018">
+    <failure message="Timed out after 15 seconds waiting for element to be clickable: By.xpath: //li[text()=&apos;鸾刀(luandao)&apos;]
+Build info: version: &apos;2.53.1&apos;, revision: &apos;a36b8b1cd5757287168e54b817830adce9b0158d&apos;, time: &apos;2016-06-30 19:26:09&apos;
+System info: host: &apos;DESKTOP-HQEC60V&apos;, ip: &apos;172.18.105.183&apos;, os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_131&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{mobileEmulationEnabled=false, timeouts={implicit=0, pageLoad=300000, script=30000}, hasTouchScreen=false, platform=XP, acceptSslCerts=false, goog:chromeOptions={debuggerAddress=localhost:61724}, acceptInsecureCerts=false, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, setWindowRect=true, unexpectedAlertBehaviour=ignore, applicationCacheEnabled=false, rotatable=false, networkConnectionEnabled=false, chrome={chromedriverVersion=85.0.4183.83 (94abc2237ae0c9a4cb5f035431c8adfb94324633-refs/branch-heads/4183@{#1658}), userDataDir=C:\Users\samlin\AppData\Local\Temp\scoped_dir4508_1605389108}, takesHeapSnapshot=true, pageLoadStrategy=normal, strictFileInteractability=false, databaseEnabled=false, handlesAlerts=true, version=85.0.4183.83, browserConnectionEnabled=false, proxy={}, nativeEvents=true, locationContextEnabled=true, cssSelectorsEnabled=true, webauthn:virtualAuthenticators=true}]
+Session ID: 5c061c3d8cbd25d30286ef19dd8dc0cf" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: Timed out after 15 seconds waiting for element to be clickable: By.xpath: //li[text()=&apos;鸾刀(luandao)&apos;]
+Build info: version: &apos;2.53.1&apos;, revision: &apos;a36b8b1cd5757287168e54b817830adce9b0158d&apos;, time: &apos;2016-06-30 19:26:09&apos;
+System info: host: &apos;DESKTOP-HQEC60V&apos;, ip: &apos;172.18.105.183&apos;, os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_131&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{mobileEmulationEnabled=false, timeouts={implicit=0, pageLoad=300000, script=30000}, hasTouchScreen=false, platform=XP, acceptSslCerts=false, goog:chromeOptions={debuggerAddress=localhost:61724}, acceptInsecureCerts=false, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, setWindowRect=true, unexpectedAlertBehaviour=ignore, applicationCacheEnabled=false, rotatable=false, networkConnectionEnabled=false, chrome={chromedriverVersion=85.0.4183.83 (94abc2237ae0c9a4cb5f035431c8adfb94324633-refs/branch-heads/4183@{#1658}), userDataDir=C:\Users\samlin\AppData\Local\Temp\scoped_dir4508_1605389108}, takesHeapSnapshot=true, pageLoadStrategy=normal, strictFileInteractability=false, databaseEnabled=false, handlesAlerts=true, version=85.0.4183.83, browserConnectionEnabled=false, proxy={}, nativeEvents=true, locationContextEnabled=true, cssSelectorsEnabled=true, webauthn:virtualAuthenticators=true}]
+Session ID: 5c061c3d8cbd25d30286ef19dd8dc0cf
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:80)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:261)
+	at base.FindEle.getElementClickable(FindEle.java:161)
+	at base.OperateOnElements.click(OperateOnElements.java:40)
+	at cases.Goblin.case_1(Goblin.java:33)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//li[text()=&apos;鸾刀(luandao)&apos;]&quot;}
+  (Session info: chrome=85.0.4183.83)
+  (Driver info: chromedriver=85.0.4183.83 (94abc2237ae0c9a4cb5f035431c8adfb94324633-refs/branch-heads/4183@{#1658}),platform=Windows NT 10.0.18362 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 9 milliseconds
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;2.53.1&apos;, revision: &apos;a36b8b1cd5757287168e54b817830adce9b0158d&apos;, time: &apos;2016-06-30 19:26:09&apos;
+System info: host: &apos;DESKTOP-HQEC60V&apos;, ip: &apos;172.18.105.183&apos;, os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_131&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{mobileEmulationEnabled=false, timeouts={implicit=0, pageLoad=300000, script=30000}, hasTouchScreen=false, platform=XP, acceptSslCerts=false, goog:chromeOptions={debuggerAddress=localhost:61724}, acceptInsecureCerts=false, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, setWindowRect=true, unexpectedAlertBehaviour=ignore, applicationCacheEnabled=false, rotatable=false, networkConnectionEnabled=false, chrome={chromedriverVersion=85.0.4183.83 (94abc2237ae0c9a4cb5f035431c8adfb94324633-refs/branch-heads/4183@{#1658}), userDataDir=C:\Users\samlin\AppData\Local\Temp\scoped_dir4508_1605389108}, takesHeapSnapshot=true, pageLoadStrategy=normal, strictFileInteractability=false, databaseEnabled=false, handlesAlerts=true, version=85.0.4183.83, browserConnectionEnabled=false, proxy={}, nativeEvents=true, locationContextEnabled=true, cssSelectorsEnabled=true, webauthn:virtualAuthenticators=true}]
+Session ID: 5c061c3d8cbd25d30286ef19dd8dc0cf
+*** Element info: {Using=xpath, value=//li[text()=&apos;鸾刀(luandao)&apos;]}
+	at sun.reflect.GeneratedConstructorAccessor9.newInstance(Unknown Source)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.openqa.selenium.remote.ErrorHandler.createThrowable(ErrorHandler.java:206)
+	at org.openqa.selenium.remote.ErrorHandler.throwIfResponseFailed(ErrorHandler.java:158)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:363)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:500)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:361)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.support.ui.ExpectedConditions.findElement(ExpectedConditions.java:899)
+	at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:41)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+	at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:653)
+	at org.openqa.selenium.support.ui.ExpectedConditions$22.apply(ExpectedConditions.java:646)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:238)
+	... 36 more
+</failure>
+    <system-out>[INFO] 2020-10-10 15:23:15 method: base.OperateOnDriver.maximize(OperateOnDriver.java:49)-----������������
+[INFO] 2020-10-10 15:23:15 method: base.OperateOnDriver.to(OperateOnDriver.java:28)-----�򿪲���ҳ���ַ��https://xh.test.wacai.info/goblin/dashboard
+[INFO] 2020-10-10 15:23:15 method: base.FindEle.getElement(FindEle.java:48)-----��xpath��ʽ��ʼ���ҡ�Goblin��¼ҳ���ġ���¼�û�����Ԫ��
+[INFO] 2020-10-10 15:23:15 method: base.OperateOnElements.fillIn(OperateOnElements.java:59)-----������¼�û������������ݣ�luandao
+[INFO] 2020-10-10 15:23:15 method: base.FindEle.getElement(FindEle.java:48)-----��xpath��ʽ��ʼ���ҡ�Goblin��¼ҳ���ġ���¼�����Ԫ��
+[INFO] 2020-10-10 15:23:15 method: base.OperateOnElements.fillIn(OperateOnElements.java:59)-----������¼������������ݣ�520058~Wo
+[INFO] 2020-10-10 15:23:15 method: base.FindEle.getElementClickable(FindEle.java:153)-----��xpath��ʽ��ʼ���ҡ�Goblin��¼ҳ���ġ���¼��ť��Ԫ��
+[INFO] 2020-10-10 15:23:15 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ���¼��ť
+[INFO] 2020-10-10 15:23:18 method: base.FindEle.getElementClickable(FindEle.java:153)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ����ս�ֹ��ΪX��ť��Ԫ��
+[INFO] 2020-10-10 15:23:18 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ����ս�ֹ��ΪX��ť
+[INFO] 2020-10-10 15:23:19 method: base.FindEle.getElement(FindEle.java:48)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ����ս�ֹ��ΪX��ť��Ԫ��
+[INFO] 2020-10-10 15:23:19 method: base.FindEle$1.apply(FindEle.java:63)-----�Ҳ�����Ӧ�������������xml����
+[INFO] 2020-10-10 15:23:19 method: base.FindEle.getElementClickable(FindEle.java:153)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ����ս�ֹ��ΪX��ť��Ԫ��
+[INFO] 2020-10-10 15:23:20 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ����ս�ֹ��ΪX��ť
+[INFO] 2020-10-10 15:23:20 method: base.FindEle.getElement(FindEle.java:48)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ�����̨��Ԫ��
+[INFO] 2020-10-10 15:23:20 method: base.FindEle.getElementClickable(FindEle.java:153)-----��cssSelector��ʽ��ʼ���ҡ�Goblin��ҳ���ġ����Ҵ���Ԫ��
+[INFO] 2020-10-10 15:23:20 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ����Ҵ���
+[INFO] 2020-10-10 15:23:20 method: base.FindEle.getElementClickable(FindEle.java:153)-----��cssSelector��ʽ��ʼ���ҡ�Goblin��ҳ���ġ���ѡ����ջ�����Ԫ��
+[INFO] 2020-10-10 15:23:20 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ���ѡ����ջ���
+[INFO] 2020-10-10 15:23:21 method: base.FindEle.getElementClickable(FindEle.java:153)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ���������/����塿Ԫ��
+[INFO] 2020-10-10 15:23:21 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ���������/�����
+[INFO] 2020-10-10 15:23:21 method: base.FindEle.getElementClickable(FindEle.java:153)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ���ѡ��ڵ㡿Ԫ��
+[INFO] 2020-10-10 15:23:21 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ���ѡ��ڵ�
+[INFO] 2020-10-10 15:23:21 method: base.FindEle.getElementClickable(FindEle.java:153)-----��cssSelector��ʽ��ʼ���ҡ�Goblin��ҳ���ġ���������/�����-�ڵ㡿Ԫ��
+[INFO] 2020-10-10 15:23:21 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ���������/�����-�ڵ�
+[INFO] 2020-10-10 15:23:21 method: base.FindEle.getElementClickable(FindEle.java:153)-----��cssSelector��ʽ��ʼ���ҡ�Goblin��ҳ���ġ�����Ա������Ԫ��
+[INFO] 2020-10-10 15:23:21 method: base.OperateOnElements.click(OperateOnElements.java:41)-----���Ԫ�أ�����Ա������
+[INFO] 2020-10-10 15:23:21 method: base.FindEle.getElementClickable(FindEle.java:153)-----��xpath��ʽ��ʼ���ҡ�Goblin��ҳ���ġ���ѡ�����Ա��Ԫ��
+</system-out>
+    <system-err>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;/html/body/div[2]/div/div[2]/div/div[2]/button/span&quot;}
+  (Session info: chrome=85.0.4183.83)
+  (Driver info: chromedriver=85.0.4183.83 (94abc2237ae0c9a4cb5f035431c8adfb94324633-refs/branch-heads/4183@{#1658}),platform=Windows NT 10.0.18362 x86_64) (WARNING: The server did not provide any stacktrace information)
+Command duration or timeout: 149 milliseconds
+For documentation on this error, please visit: http://seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;2.53.1&apos;, revision: &apos;a36b8b1cd5757287168e54b817830adce9b0158d&apos;, time: &apos;2016-06-30 19:26:09&apos;
+System info: host: &apos;DESKTOP-HQEC60V&apos;, ip: &apos;172.18.105.183&apos;, os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_131&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities [{mobileEmulationEnabled=false, timeouts={implicit=0, pageLoad=300000, script=30000}, hasTouchScreen=false, platform=XP, acceptSslCerts=false, goog:chromeOptions={debuggerAddress=localhost:61724}, acceptInsecureCerts=false, webStorageEnabled=true, browserName=chrome, takesScreenshot=true, javascriptEnabled=true, setWindowRect=true, unexpectedAlertBehaviour=ignore, applicationCacheEnabled=false, rotatable=false, networkConnectionEnabled=false, chrome={chromedriverVersion=85.0.4183.83 (94abc2237ae0c9a4cb5f035431c8adfb94324633-refs/branch-heads/4183@{#1658}), userDataDir=C:\Users\samlin\AppData\Local\Temp\scoped_dir4508_1605389108}, takesHeapSnapshot=true, pageLoadStrategy=normal, strictFileInteractability=false, databaseEnabled=false, handlesAlerts=true, version=85.0.4183.83, browserConnectionEnabled=false, proxy={}, nativeEvents=true, locationContextEnabled=true, cssSelectorsEnabled=true, webauthn:virtualAuthenticators=true}]
+Session ID: 5c061c3d8cbd25d30286ef19dd8dc0cf
+*** Element info: {Using=xpath, value=/html/body/div[2]/div/div[2]/div/div[2]/button/span}
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.lang.reflect.Constructor.newInstance(Constructor.java:423)
+	at org.openqa.selenium.remote.ErrorHandler.createThrowable(ErrorHandler.java:206)
+	at org.openqa.selenium.remote.ErrorHandler.throwIfResponseFailed(ErrorHandler.java:158)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:363)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:500)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:361)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at base.FindEle$1.apply(FindEle.java:61)
+	at base.FindEle$1.apply(FindEle.java:1)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:238)
+	at base.FindEle.getElement(FindEle.java:52)
+	at projectPrepare.GoblinBaseReady.beforeTest(GoblinBaseReady.java:39)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:85)
+	at org.testng.internal.Invoker.invokeConfigurationMethod(Invoker.java:510)
+	at org.testng.internal.Invoker.invokeConfigurations(Invoker.java:211)
+	at org.testng.internal.Invoker.invokeMethod(Invoker.java:585)
+	at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:821)
+	at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:1131)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:108)
+	at org.testng.TestRunner.privateRun(TestRunner.java:773)
+	at org.testng.TestRunner.run(TestRunner.java:623)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:357)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:352)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:310)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:259)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:86)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1185)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1110)
+	at org.testng.TestNG.run(TestNG.java:1018)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:74)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:93)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:101)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.apache.maven.surefire.booter.ProviderFactory$ClassLoaderProxy.invoke(ProviderFactory.java:103)
+	at com.sun.proxy.$Proxy0.invoke(Unknown Source)
+	at org.apache.maven.surefire.booter.SurefireStarter.invokeProvider(SurefireStarter.java:145)
+	at org.apache.maven.surefire.booter.SurefireStarter.runSuitesInProcess(SurefireStarter.java:87)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:69)
+</system-err>
+  </testcase>
+  <testcase classname="cases.Demo" name="ECS_001" time="7.349"/>
+  <testcase classname="cases.Goblin" name="case_1" time="2.112"/>
+</testsuite>

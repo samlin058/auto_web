@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [Suite]">
+  <parameter name="driverPath" value="src/test/resources/Driver/chromedriver.exe"/>
+  <parameter name="sleniumVersion" value="2.x"/>
+  <parameter name="browserType" value="chrome"/>
+  <listeners>
+    <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+    <listener class-name="listener.TestFailureListener"/>
+  </listeners>
+  <test name="test2(failed)">
+    <classes>
+      <class name="cases.Goblin">
+        <methods>
+          <include name="maxBrowser"/>
+          <include name="maxBrowser"/>
+          <include name="case_1"/>
+        </methods>
+      </class> <!-- cases.Goblin -->
+      <class name="cases.Demo">
+        <methods>
+          <include name="afterClass"/>
+          <include name="beforeSuite"/>
+        </methods>
+      </class> <!-- cases.Demo -->
+    </classes>
+  </test> <!-- test2(failed) -->
+</suite> <!-- Failed suite [Suite] -->
